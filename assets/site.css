@@ -76,6 +76,8 @@ nav a:hover, nav a[aria-current="page"] { color: var(--coral); text-decoration: 
 .app-intro p:last-child { margin-bottom: 0; }
 .strap { font-family: "Fredoka", system-ui, sans-serif; font-weight: 600; font-size: 19px; }
 .peaches { width: 190px; flex: none; }
+.science { background: linear-gradient(135deg, #ffe3ea, #fff4c9); }
+.science p { margin-bottom: 0; }
 .wrap.wide { max-width: 1040px; }
 .shots { list-style: none; margin: 8px 0 20px; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
 .shots li { margin: 0; text-align: center; }
